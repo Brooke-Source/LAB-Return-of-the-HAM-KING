@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('hamfeast2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #3f120f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-top: 40px;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  font-weight: bolder;
+  border: 3px solid #f7b917;
+  border-radius: 5px;
+  background-color: #fac4c7;
+}
+
+.nav-links li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #3f120f;
+  font-size: 1rem;
+  padding: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #f7b917;
+}
+
+.logo .image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.logo .image-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  mix-blend-mode: multiply;
+  opacity: 0.5;
+  pointer-events: none;
+  animation: pulseOverlay 3s infinite;
+}
+
+.logo img {
+  display: block;
+  width: 120px;
+  height: auto;
+  animation: pulseImage 3s infinite;
+  border: 3px solid #f7b917;
+}
+
+@keyframes pulseImage {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.ad-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #f7b917;
+  background-color: #fac4c7;
+  border-radius: 10%;
+  width: 50px;
+  border: #f7b917 3px solid;
+  margin-left: 50px;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #fac4c7;
+    position: absolute;
+    top: 70px;
+    right: 40px;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .ad-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sale-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+h1 {
+  color: #3f120f;
+  border: 2px solid #f7b917;
+  padding: 0.5rem 1rem;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  background-color: rgba(250, 196, 199, 0.7);
+  display: inline-block;
+  border-radius: 8px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+section {
+  background-color: rgba(250, 196, 199, 0.7);
+  border: 2px solid #f7b917;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 100%;
+  max-width: 100%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.ad-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.sale-card {
+  background-color: #ffffff;
+  border: 2px solid #f7b917;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  text-align: left;
+  width: 280px;
+}
+
+.sale-card h3 {
+  margin-top: 0.5rem;
+  color: #3f120f;
+}
+
+.sale-card p {
+  margin: 0.25rem 0;
+}
+
+.sale-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #f7b917;
+  width: 100%;
+  position: relative;
+  bottom: 0;
+  margin-top: auto;
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Whole Milk",
+    "regularPrice": "$3.49",
+    "salePrice": "$2.99",
+    "description": "Creamy whole milk, perfect for cereal or baking.",
+    "department": "Dairy",
+    "image": "Whole Milk.png"
+  },
+  {
+    "name": "Cheddar Cheese",
+    "regularPrice": "$5.25",
+    "salePrice": "$4.49",
+    "description": "Sharp cheddar block, aged to perfection.",
+    "department": "Dairy",
+    "image": "chedder cheese.png"
+  },
+  {
+    "name": "Yogurt Pack",
+    "regularPrice": "$3.99",
+    "salePrice": "$3.25",
+    "description": "Assorted fruit-flavored yogurts, 6-pack.",
+    "department": "Dairy",
+    "image": "Yogurt Pack.png"
+  },
+  {
+    "name": "Sourdough Loaf",
+    "regularPrice": "$4.50",
+    "salePrice": "$3.99",
+    "description": "Artisan sourdough with a crispy crust.",
+    "department": "Bread",
+    "image": "sourdough.png"
+  },
+  {
+    "name": "Bagels (6-pack)",
+    "regularPrice": "$3.25",
+    "salePrice": "$2.50",
+    "description": "Fresh bagels, perfect for breakfast.",
+    "department": "Bread",
+    "image": "bagel.png"
+  },
+  {
+    "name": "Brioche Buns",
+    "regularPrice": "$4.25",
+    "salePrice": "$3.50",
+    "description": "Soft and buttery buns for gourmet burgers.",
+    "department": "Bread",
+    "image": "briochebun.png"
+  },
+  {
+    "name": "Ham Slab",
+    "regularPrice": "$6.75",
+    "salePrice": "$5.99",
+    "description": "Thick-cut ham, ideal for roasting.",
+    "department": "Meat",
+    "image": "Ham Slab.png"
+  },
+  {
+    "name": "Ground Beef",
+    "regularPrice": "$5.25",
+    "salePrice": "$4.75",
+    "description": "Lean ground beef for tacos or burgers.",
+    "department": "Meat",
+    "image": "Ground Beef.png"
+  },
+  {
+    "name": "Chicken Thighs",
+    "regularPrice": "$4.99",
+    "salePrice": "$4.25",
+    "description": "Juicy bone-in chicken thighs.",
+    "department": "Meat",
+    "image": "Chicken Thighs.png"
+  },
+  {
+    "name": "Orange Juice",
+    "regularPrice": "$4.25",
+    "salePrice": "$3.49",
+    "description": "Fresh-squeezed orange juice, no pulp.",
+    "department": "Drinks",
+    "image": "Orange Juice.png"
+  },
+  {
+    "name": "Sparkling Water",
+    "regularPrice": "$2.50",
+    "salePrice": "$1.99",
+    "description": "Lime-flavored sparkling water, 12-pack.",
+    "department": "Drinks",
+    "image": "Sparkling Water.png"
+  },
+  {
+    "name": "Iced Tea",
+    "regularPrice": "$3.75",
+    "salePrice": "$3.00",
+    "description": "Sweetened iced tea, 1 gallon.",
+    "department": "Drinks",
+    "image": "Iced Tea.png"
+  },
+  {
+    "name": "Frozen Pizza",
+    "regularPrice": "$5.75",
+    "salePrice": "$4.99",
+    "description": "Pepperoni pizza with crispy crust.",
+    "department": "Frozen",
+    "image": "Frozen Pizza.png"
+  },
+  {
+    "name": "Ice Cream Tub",
+    "regularPrice": "$4.25",
+    "salePrice": "$3.75",
+    "description": "Vanilla bean ice cream, 1.5 qt.",
+    "department": "Frozen",
+    "image": "Ice Cream Tub.png"
+  },
+  {
+    "name": "Frozen Veggies",
+    "regularPrice": "$2.99",
+    "salePrice": "$2.25",
+    "description": "Mixed vegetables, steamable bag.",
+    "department": "Frozen",
+    "image": "Frozen Veggies.png"
+  },
+  {
+    "name": "Frozen Waffles",
+    "regularPrice": "$3.50",
+    "salePrice": "$2.99",
+    "description": "Golden waffles, 10-count.",
+    "department": "Frozen",
+    "image": "Frozen Waffles.png"
+  },
+  {
+    "name": "Frozen Burritos",
+    "regularPrice": "$4.25",
+    "salePrice": "$3.50",
+    "description": "Bean and cheese burritos, 8-pack.",
+    "department": "Frozen",
+    "image": "Frozen Burrito.png"
+  },
+  {
+    "name": "Chocolate Milk",
+    "regularPrice": "$3.75",
+    "salePrice": "$3.00",
+    "description": "Rich chocolate milk, 1/2 Gallon.",
+    "department": "Dairy",
+    "image": "Chocolate Milk.png"
+  },
+  {
+    "name": "Multigrain Bread",
+    "regularPrice": "$4.00",
+    "salePrice": "$3.25",
+    "description": "Hearty multigrain sandwich bread.",
+    "department": "Bread",
+    "image": "Multigrain Bread.png"
+  },
+  {
+    "name": "Turkey Slices",
+    "regularPrice": "$5.50",
+    "salePrice": "$4.75",
+    "description": "Deli-style turkey breast slices.",
+    "department": "Meat",
+    "image": "Turkey Slices.png"
+  }
+]
